@@ -1,0 +1,31 @@
+name = "consignment-demo"
+main = "src/cloud.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/tour.mp4", "/api/*"]
+
+[[durable_objects.bindings]]
+name = "VISITORS"
+class_name = "VisitorBox"
+
+[[durable_objects.bindings]]
+name = "SHOP"
+class_name = "Shop"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["VisitorBox", "Shop"]
+
+# Puts a real store back to its starting state every night. Does nothing in stand-in mode.
+[triggers]
+crons = ["0 9 * * *"]
+
+# Shopify settings are never written here. See README.md.
+[vars]
+HOMEPAGE_URL = "https://stevenjirjisportfolio-d30rdy6d3p.live-website.com/"
+UPWORK_URL = "https://www.upwork.com/freelancers/~01fefd062f114e8558"
