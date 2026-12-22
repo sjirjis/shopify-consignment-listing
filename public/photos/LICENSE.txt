@@ -1,0 +1,1 @@
+These furniture pictures are original drawings made for this demo (scripts/draw.mjs). No photographs or third-party artwork are used. Free to use within this portfolio demo.

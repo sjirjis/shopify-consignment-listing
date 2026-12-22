@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gable &amp; Wren: from stock list to online shop (demo)</title>
+<meta name="description" content="Mark a piece of furniture Ready for Web and watch the shop listing and social posts get made.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 15L16 5l12 10v12H4z' fill='%233f5e52'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demobar">
+  <span><strong>Demo site.</strong> The business is made up.</span>
+  <a class="tourlink" href="tour.mp4">&#9654; Watch the tour (2:10)</a>
+  <span class="links"><a id="homeLink" href="/">&larr; Portfolio</a><a id="upworkLink" href="/" target="_blank" rel="noopener">Message me on Upwork</a></span>
+</div>
+<section class="tourband" aria-labelledby="tourTitle" style="--t-ink:#2d2a25;--t-accent:#3f5e52">
+  <div class="tourwrap">
+    <a class="tourplay" href="tour.mp4" aria-label="Watch the video, 2:10"><img src="tour.jpg" alt="" width="1280" height="720"><span class="tourbtn"><span aria-hidden="true">&#9654;</span> Watch the video <small>2:10</small></span></a>
+    <div class="tourtext">
+      <h2 id="tourTitle">What this could do for a business</h2>
+      <ul><li>New pieces go online the day they arrive</li><li>Fewer mistakes a customer can see</li><li>One list to keep up to date</li></ul>
+    </div>
+  </div>
+</section>
+<header class="top">
+  <p class="brand">Gable &amp; Wren <span>consignment furniture</span></p>
+  <nav><a href="shop.html" target="gwshop">View the shop</a><button id="reset" class="quiet" type="button">Start over</button></nav>
+</header>
+<main id="main" tabindex="-1">
+  <h1>Mark a piece “Ready for Web”. The rest happens by itself.</h1>
+  <p class="lead">The listing goes to the online shop, social posts are drafted, and the link comes back to your stock list.</p>
+  <p id="mode" class="note" hidden></p>
+  <p class="try">Try: the <strong>oak nightstand</strong> for the normal path, the <strong>maple bookshelf</strong> to see a piece held back.</p>
+  <p id="error" class="error" role="alert"></p>
+  <div class="work">
+    <section aria-labelledby="stockTitle" class="stock">
+      <div class="head"><h2 id="stockTitle">Stock list</h2><p class="hint">Airtable-style table (simulated)</p></div>
+      <div id="retry"></div>
+      <div id="table"></div>
+      <div class="under">
+        <label class="switch"><input type="checkbox" id="fail"> <span>Make Shopify fail, to see what happens</span></label>
+        <p><a id="etsy" class="quiet" href="/api/etsy.csv" download>Download Etsy-ready file</a></p>
+      </div>
+      <p class="hint">The Etsy file holds listed pieces that are 20 or more years old, the age Etsy asks of “vintage” goods. Etsy itself isn’t connected.</p>
+    </section>
+    <aside id="panel" aria-live="polite" tabindex="-1"></aside>
+  </div>
+  <section class="how">
+    <h2>How it works</h2>
+    <div class="cols">
+      <div><h3>What’s real</h3><p>The checks, the listing text, one listing per piece however often you send it, the retry list and the downloads.</p></div>
+      <div><h3>What’s simulated</h3><p id="simulated">The stock list is our own stand-in for Airtable. The shop is a practice copy, not yet a Shopify store. Facebook and Instagram posts are written but never posted.</p></div>
+      <div><h3>For your shop</h3><p>The same steps would watch your Airtable base, create the product in your Shopify store and hand the posts to your Facebook Page and Instagram business account.</p></div>
+      <div><h3>Nothing to type</h3><p>Every choice is fixed, so there is nothing personal to enter. Your copy of the list is private to your browser and erased within about a day.</p></div>
+    </div>
+  </section>
+</main>
+<footer><p>Gable &amp; Wren is made up. The furniture pictures are drawings, and nothing is for sale.</p></footer>
+<script type="module" src="app.js"></script>
+<script type="module" src="tour.js"></script>
+</body>
+</html>
